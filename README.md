@@ -31,8 +31,6 @@ Responsive design for desktop and mobile
 
 Installation
 
-Clone this repository:
-git clone https://github.com/username/gcmsmardan-website.git
 
 Move into the project folder.
 
